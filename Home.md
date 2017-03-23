@@ -1,7 +1,7 @@
 # GardenWatering
 
 ## Controller
-### Specification
+### Specifications
 * Compatible Arduino IDE
 * Battery charging & management
 * 2x Vannes
@@ -17,7 +17,7 @@
 
 
 ## SoilProbe
-### Specification
+### Specifications
 * Soil Moisture -> Custom made
 * Luminosity -> BH1750
 * Indoor Air temperature -> Bosch BME280
