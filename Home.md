@@ -1,7 +1,7 @@
 # GardenWatering
 
 ## Controller
-## Specification
+### Specification
 * Compatible Arduino IDE
 * Battery charging & management
 * 2x Vannes
@@ -24,3 +24,13 @@
 * Indoor Air humidity -> Bosch BME280
 * Indoor Air pressure -> Bosch BME280
 * Soil temperature -> DS18B20
+
+
+## Paramètres de mesures
+* Temperature extérieur
+* Temperature intérieur (serre)
+* Temperature du sol
+* Humidité extérieur
+* Humidité intérieur (serre)
+* Humidité du sol (Capacité du sol + Conductivité du sol)
+* Luminosité ambiante intérieur
