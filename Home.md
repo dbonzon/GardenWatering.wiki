@@ -1,11 +1,26 @@
 # GardenWatering
 
 ## Controller
+## Specification
+* Compatible Arduino IDE
+* Battery charging & management
+* 2x Vannes
+* 1x Stepper/Servos volet
+* 1x Debit mètre
+* SD card datalogger
+* Outdoor temperature
+* Mise en veille carte + peripherique
+* Connection Wifi pour data streaming
+* (Connection GPRS pour data streaming)
+* I2C pour sonde Tindie
+* OneWire pour sonde Custom made
+
 
 ## SoilProbe
 ### Specification
 * Soil Moisture -> Custom made
 * Luminosity -> BH1750
-* Air temperature -> Bosch BME280
-* Air humidity -> Bosch BME280
-* Air pressure -> Bosch BME280
+* Indoor Air temperature -> Bosch BME280
+* Indoor Air humidity -> Bosch BME280
+* Indoor Air pressure -> Bosch BME280
+* Soil temperature -> DS18B20
