@@ -1,6 +1,6 @@
-# GardenWatering
+# SmartGarden
 
-## Controller
+## MainController
 ### Specifications
 * Compatible Arduino IDE
 * Battery charging & management
